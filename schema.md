@@ -5,10 +5,10 @@
 | **column name**   | **data type** | **details**               |
 | ----------------- | ------------- | ------------------------- |
 | `id`              | integer       | not null, primary key     |
-| `username`        | string        | not null, indexed, unique |
-| `email`           | string        | not null, indexed, unique |
+| `username`        | string        | not null, indexed, `unique` |
+| `email`           | string        | not null, indexed, `unique` |
 | `password_digest` | string        | not null                  |
-| `session_token`   | string        | not null, indexed, unique |
+| `session_token`   | string        | not null, indexed, `unique` |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
@@ -21,23 +21,24 @@
 | **column name**   | **data type** | **details**               |
 | ----------------- | ------------- | ------------------------- |
 | `id`              | integer       | not null, primary key     |
-| `user_id`         | string        | not null, indexed, unique |
-| `title`           | string        | not null, indexed, unique |
+| `user_id`         | integer       | not null, foreign key, indexed, `unique` |
+| `title`           | string        | not null, indexed, `unique` |
 | `description`     | string        | not null                  |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
 * user_id references users
-* index on user_id, unique: true
 * index on title
+* index on[:user_id, :title], unique: true
+
 
 ## `likes`
 
 | **column name**   | **data type** | **details**               |
 | ----------------- | ------------- | ------------------------- |
 | `id`              | integer       | not null, primary key     |
-| `liker_id`        | string        | not null, indexed, unique |
-| `photo_id`  | string        | not null, indexed, unique |
+| `liker_id`        | integer       | not null, foreign key, indexed, `unique` |
+| `photo_id`        | integer       | not null, foreign key, indexed, `unique` |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
@@ -46,13 +47,14 @@
 * index on photo_id 
 * index on [liker_id, photo_id], unique: true 
 
+
 ## `comments`
 
 | **column name**   | **data type** | **details**               |
 | ----------------- | ------------- | ------------------------- |
 | `id`              | integer       | not null, primary key     |
-| `commenter_id`    | string        | not null, indexed, unique |
-| `photo_id`        | string        | not null, indexed, unique |
+| `commenter_id`    | integer       | not null, foreign key, indexed, `unique` |
+| `photo_id`        | integer       | not null, foreign key, indexed, `unique` |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
@@ -65,8 +67,8 @@
 | **column name**   | **data type** | **details**               |
 | ----------------- | ------------- | ------------------------- |
 | `id`              | integer       | not null, primary key     |
-| `follower_id`     | string        | not null, indexed, unique |
-| `followed_id`     | string        | not null, indexed, unique |
+| `follower_id`     | integer       | not null, foreign key, indexed, `unique`|
+| `followed_id`     | integer       | not null, foreign key, indexed, `unique` |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
