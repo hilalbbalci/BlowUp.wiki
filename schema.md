@@ -55,6 +55,7 @@
 | `id`              | integer       | not null, primary key     |
 | `commenter_id`    | integer       | not null, foreign key, indexed, `unique` |
 | `photo_id`        | integer       | not null, foreign key, indexed, `unique` |
+| `comment`         | text          | not null                  |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
@@ -76,4 +77,5 @@
 * followed_id references users
 * index on [:follower_id, :followed_id], unique: true
 * index on followed_id
+* index on follower_id
 
