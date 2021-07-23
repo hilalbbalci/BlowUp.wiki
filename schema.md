@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## users
+## `users`
 
 | **column name**   | **data type** | **details**               |
 | ----------------- | ------------- | ------------------------- |
@@ -16,7 +16,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## photos
+## `photos`
 
 | **column name**   | **data type** | **details**               |
 | ----------------- | ------------- | ------------------------- |
@@ -31,7 +31,7 @@
 * index on user_id, unique: true
 * index on title
 
-## likes
+## `likes`
 
 | **column name**   | **data type** | **details**               |
 | ----------------- | ------------- | ------------------------- |
@@ -46,7 +46,7 @@
 * index on photo_id 
 * index on [liker_id, photo_id], unique: true 
 
-## comments
+## `comments`
 
 | **column name**   | **data type** | **details**               |
 | ----------------- | ------------- | ------------------------- |
@@ -60,7 +60,7 @@
 * photo_id references photos
 * index on photo_id
 
-## follows
+## `follows`
 
 | **column name**   | **data type** | **details**               |
 | ----------------- | ------------- | ------------------------- |
