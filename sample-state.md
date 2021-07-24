@@ -26,12 +26,12 @@
             }
         },
         follows: {
-            1: {
+            47: {
                 id: 47,
                 followedId: 1,
                 followerId: 10
             },
-            2: {
+            52: {
                 id: 52,
                 followedId: 2,
                 followerId: 7
