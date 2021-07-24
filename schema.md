@@ -30,6 +30,7 @@
 * user_id references users
 * index on title
 * index on[:user_id, :title], `unique: true`
+* index on user_id 
 
 
 ## `likes`
