@@ -13,8 +13,7 @@ BlowUp, a 500px clone, is a global online photo-sharing platform for photographe
    * Users have a public profile
    * The home feed displays the latest posts
 ### 6. Tags and search images (08/11/2021, 1.5 days)
-   * Logged in users can add tags when creating or editing a post
-   * Users should be able to search by typing on text box 
+   * Users should be able to search a user or a photo by typing username or photo title on text box 
 ### 7. Production README (08/12/2021, 0.5 days)
 
 
