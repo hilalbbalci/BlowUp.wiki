@@ -5,7 +5,7 @@
 
  ### `users`
 
-* `GET /api/users` - returns the user information of displayed photos and for the User Search feature
+* `GET /api/users` - returns the User Search feature
 * `GET /api/users/:id` - returns the user information
 * `POST /api/users` - sign up
 
@@ -25,7 +25,7 @@
 * `DELETE /api/likes/:id` - unlike a photo
 
 # comments
-* `POST /api/commentss` - comment on a photo
+* `POST /api/comments` - comment on a photo
 * `DELETE /api/comments/:id` - delete the comment
 
 # follows
