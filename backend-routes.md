@@ -5,7 +5,7 @@
 
  ### `users`
 
-* `GET /api/users` - returns the User Search feature
+* `GET /api/users` - returns the users matching the search text
 * `GET /api/users/:id` - returns the user information
 * `POST /api/users` - sign up
 
