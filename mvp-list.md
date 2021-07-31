@@ -3,7 +3,7 @@ BlowUp, a 500px clone, is a global online photo-sharing platform for photographe
 ### 2. New account creation, login (08/02/2021, 2 days)
    * Users can sign up, sign in, log out
    * Users can't use certain features without logging in (creating posts and following)
-### 3. Posts (08/04/2021, 2 days)
+### 3. Photos (08/04/2021, 2 days)
    * Logged in users can upload photos as a post
    * Users can view posts
    * Logged in users can edit and delete their own existing posts
